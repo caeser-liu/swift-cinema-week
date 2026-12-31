@@ -1,0 +1,80 @@
+Linux 6.8.0-111-generic x86_64
+Python 3.10.12
+Playwright 1.66.1 / Chromium 161.0.8219.4
+python3 reference/build.py --check
+python3 acceptance/oracle.py
+python3 acceptance/verify_ui.py --capture
+
+Built index.html
+PASS exact HTML rebuild 445469 bytes
+default 7 10183 76 2378 落幕
+balanced 7 19229 83 3176 续约
+premium 7 22407 55 2629 落幕
+empty 1 -520 55 0 停业
+01 PASS campaign starts from the supplied inputs
+02 PASS poster assets and panoramic theatre decoded
+03 PASS opening forecast 331 guests and CNY 873
+04 PASS fit layout 1440
+05 PASS fit layout 1280
+06 PASS fit layout 1090
+07 PASS fit layout 875
+08 PASS fit layout 768
+09 PASS fit layout 585
+10 PASS fit layout 390
+11 PASS fit layout 320
+12 PASS manual and turnover rule
+13 PASS Escape dismisses manuals
+14 PASS 6 films and 7 event rows
+15 PASS empty ledger
+16 PASS clear all six
+17 PASS undo restores original
+18 PASS one print cannot be in both halls
+19 PASS feature and cleaning block next show
+20 PASS long feature can occupy two windows
+21 PASS upper ticket clamp
+22 PASS lower ticket clamp
+23 PASS drag poster to screening
+24 PASS move between vacancies
+25 PASS swap two filled shows
+26 PASS keyboard select and schedule
+27 PASS later screening carries fatigue
+28 PASS reserve both improvements
+29 PASS reload local progress
+30 PASS repeated poster click keeps selection
+31 PASS mixed opening schedule
+32 PASS cancel does not settle
+33 PASS realised split, costs, attendance, retained cash
+34 PASS upgrade cannot be bought twice
+35 PASS open an earlier receipt
+36 PASS balanced run through day 2
+37 PASS balanced run through day 3
+38 PASS balanced run through day 4
+39 PASS balanced run through day 5
+40 PASS balanced run through day 6
+41 PASS balanced run through day 7
+42 PASS balanced week earns renewal
+43 PASS download seven-day JSON
+44 PASS recompute replay, ignore injected cash
+45 PASS reject malformed, impossible or duplicated data
+46 PASS reject malformed, impossible or duplicated data
+47 PASS reject malformed, impossible or duplicated data
+48 PASS reject malformed, impossible or duplicated data
+49 PASS reject malformed, impossible or duplicated data
+50 PASS all per-show fields, default
+51 PASS all per-show fields, balanced
+52 PASS all per-show fields, premium
+53 PASS all per-show fields, empty
+54 PASS insolvent opening stops play
+55 PASS default week cannot renew
+56 PASS renovation requires existing cash
+57 PASS seeded disturbance
+58 PASS 240 different schedules against independent Decimal oracle
+59 PASS reduced motion shows stationary skyline
+60 PASS small screen schedule, price and settle
+61 PASS touch controls and disabled local storage fallback
+62 PASS no page errors []
+63 PASS no HTTP traffic
+TOTAL 63 PASS
+f79634e4875fe97e8887767580f2fe5fb9d8aa1d4251a02fd2a2c2273840d1dd  reference/index.html
+
+Exit 0
